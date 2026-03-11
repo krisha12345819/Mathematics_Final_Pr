@@ -133,7 +133,7 @@ plt.show()
   </tr>
 
 <tr>
-    <td><img src="./boxplot.png" width="400"/></td>
+    <td><img src="./images/boxplot.png" width="400"/></td>
   </tr>
 
 ### Histogram
@@ -150,7 +150,7 @@ plt.show()
   </tr>
 
 <tr>
-    <td><img src="./hist_performance.png" width="400"/></td>
+    <td><img src="./images/hist_performance.png" width="400"/></td>
   </tr>
 
 
@@ -167,9 +167,9 @@ plt.show()
     <td align="center"><strong>📉 Q-Q Plot (Projects)</strong></td>
   </tr>
   <tr>
-    <td><img src="./qq_projects.png" width="400"/></td>
+    <td><img src="./images/qq_projects.png" width="400"/></td>
   </tr>
-  
+
 ---
 
 
